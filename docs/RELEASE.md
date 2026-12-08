@@ -1,4 +1,7 @@
-# Anime Vanguards Keyless Unit Macro, Odyssey Farm & Trait Reroll (v3.2.0) — Official Windows 10/11 (x64) Release Notes
+# Anime Vanguards Keyless Unit Macro, Odyssey Farm & Trait Reroll — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `anime-vanguards-macro-script-v3.2.0-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD ANIME VANGUARDS KEYLESS UNIT MACRO, ODYSSEY FARM & TRAIT REROLL (Windows 10/11 x64 Installer & Portable ZIP)**](https://climodo.com/r/anime-vanguards-macro-script)
+
+- **Official Download Portal:** [**https://climodo.com/r/anime-vanguards-macro-script**](https://climodo.com/r/anime-vanguards-macro-script)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** anime vanguards keyless unit macro, odyssey farm & trait reroll script, anime vanguards keyless unit macro, odyssey farm & trait reroll cheat, anime vanguards keyless unit macro, odyssey farm & trait reroll cheats, anime vanguards keyless unit macro, odyssey farm & trait reroll hack, anime vanguards keyless unit macro, odyssey farm & trait reroll executor, anime vanguards keyless unit macro, odyssey farm & trait reroll keyless, anime vanguards keyless unit macro, odyssey farm & trait reroll auto farm, anime vanguards keyless unit macro, odyssey farm & trait reroll esp, anime vanguards keyless unit macro, odyssey farm & trait reroll aimbot, anime vanguards keyless unit macro, odyssey farm & trait reroll mod menu, anime vanguards keyless unit macro, odyssey farm & trait reroll download, anime vanguards keyless unit macro, odyssey farm & trait reroll 2026
